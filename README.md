@@ -1,5 +1,5 @@
 # Hi there, I'm Rishabh Pathak 👋
-### Software Engineer | Full-Stack Developer | Problem Solver
+### Software Engineer | Distributed Backend Systems & Applied AI
 
 <p align="left">
   <a href="https://github.com/RishabhPathak02" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -10,60 +10,75 @@
 
 ---
 
-I'm a passionate and results-driven Software Engineer with strong expertise in **Data Structures, Algorithms, and Full-Stack Development**. I specialize in designing and deploying scalable, high-performance applications using the **MERN stack, Java, and cloud-native DevOps practices**.
+Software Engineer focused on building **distributed backend systems, high-throughput APIs, and applied AI solutions**. Experienced in engineering channel management workflows and backend integrations for the hospitality domain, I focus on system reliability, clean architecture, and shipping production-ready code—bridging core Java backends with modern GenAI workflows.
 
-- 🎓 I'm currently pursuing my B.Tech in Computer Science from **KCC Institute of Technology and Management**, graduating in May 2026.
-- 🚀 I'm actively learning **Cloud/DevOps technologies**, including Docker and AWS.
-- 💻 I've interned at companies like **HCL Technologies and Webrigo Business Solutions**, where I've built everything from e-commerce platforms to analytics dashboards.
+### 🎯 Core Focus
+* ⚙️ **Backend & Distributed Systems:** Microservices, REST APIs, event-driven architecture (**Kafka, Redis**), and SQL optimization with **Java, Spring Boot, and PostgreSQL**.
+* 🧠 **Applied AI:** Retrieval-Augmented Generation (**RAG**), vector search, and LLM integrations using **Python and Spring AI**.
+* 🚀 **Full-Stack & Cloud:** End-to-end delivery with **Angular, Docker, and AWS**.
+
+> 🟢 **Status:** Immediate Joiner — Open to **Backend, Full-Stack, and AI Engineering** roles. Feel free to connect or reach out directly!
 
 ---
 
-## **My Tech Stack 💻**
+## **🛠️ Tech Stack**
 
 <table>
   <tr>
-    <td align="center" width="180"><strong>Languages</strong></td>
+    <td align="center" width="190"><strong>Backend & Messaging</strong></td>
     <td>
-      <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-      <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-      <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-      <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Kafka"/>
+      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>Full-Stack</strong></td>
+    <td align="center"><strong>Applied AI & GenAI</strong></td>
     <td>
-      <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-      <a href="https://nextjs.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" alt="nextjs" width="40" height="40"/></a>
-      <a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-      <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a>
-      <a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/></a>
-      <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
+      <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring AI"/>
+      <img src="https://img.shields.io/badge/RAG_Pipelines-4B0082?style=for-the-badge&logo=openai&logoColor=white" alt="RAG"/>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+      <img src="https://img.shields.io/badge/Vector_DBs-FF6F00?style=for-the-badge&logo=databricks&logoColor=white" alt="Vector DBs"/>
+      <img src="https://img.shields.io/badge/LLM_Integrations-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Integrations"/>
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>Databases</strong></td>
+    <td align="center"><strong>Databases & Caching</strong></td>
     <td>
-      <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
-      <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-      <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>DevOps & Tools</strong></td>
+    <td align="center"><strong>Frontend</strong></td>
     <td>
-      <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-      <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-      <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
-      <a href="https://postman.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
+      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Cloud & DevOps</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
     </td>
   </tr>
 </table>
 
 ---
 
-## **🚀 Coding Profiles & Stats**
+## **📊 Coding Profiles & Stats**
 
 <p align="center">
   <a href="https://leetcode.com/u/RishabhPathak02/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode"/></a>
