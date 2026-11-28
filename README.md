@@ -1,209 +1,119 @@
- <div align="center">
+# Hey, I'm Rishabh Pathak 👋
 
-<!-- NEON HERO -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=Rishabh%20Pathak&fontSize=55&fontColor=00E5FF&animation=fadeIn&stroke=00E5FF&strokeWidth=1&color=0:0D1117,50:101B2D,100:17102B&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20SYSTEMS%20%7C%20APPLIED%20AI&descSize=15&descAlignY=72&descColor=A78BFA" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00E5FF,100:A78BFA&height=180&section=header&text=Rishabh%20Pathak&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20Applied%20AI&descAlignY=60&descSize=16" width="100%" />
+</p>
 
-<a href="https://github.com/RishabhPathak02">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Designing+Scalable+REST+APIs;Exploring+Distributed+Systems;Engineering+Applied+AI+Solutions" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://github.com/RishabhPathak02"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
-<a href="https://www.linkedin.com/in/rishabhpathak02/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF" /></a>
-<a href="https://twitter.com/RishabhPathak_"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=A78BFA" /></a>
-<a href="mailto:rishabh06pathak@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00E5FF" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/OPEN_TO_WORK-00E5FF?style=flat-square&logo=checkmarx&logoColor=0D1117" />
-<img src="https://img.shields.io/badge/BACKEND_ENGINEERING-A78BFA?style=flat-square&logo=serverless&logoColor=white" />
-<img src="https://img.shields.io/badge/APPLIED_AI-00E5FF?style=flat-square&logo=openai&logoColor=0D1117" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/RishabhPathak02">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" />
+  </a>
+  <a href="https://www.linkedin.com/in/rishabhpathak02/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF" />
+  </a>
+  <a href="mailto:rishabh06pathak@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=A78BFA" />
+  </a>
+  <a href="https://twitter.com/RishabhPathak_">
+    <img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF" />
+  </a>
+</p>
 
 ---
 
-## `01` — ABOUT ME
+### 👨‍💻 About Me
 
-```java
-public class SoftwareEngineer {
-
-    private final String name = "Rishabh Pathak";
-    private final String role = "Software Engineer";
-
-    private final String[] interests = {
-        "Backend Engineering",
-        "Distributed Systems",
-        "System Design",
-        "Applied AI & GenAI"
-    };
-
-    private final String[] principles = {
-        "Clean Architecture",
-        "Scalable Solutions",
-        "Performance Optimization",
-        "Continuous Learning"
-    };
-
-    public String getMindset() {
-        return "Understand deeply. Design thoughtfully. Build reliably.";
-    }
-}
-```
-
-Software Engineer interested in building **reliable backend systems, scalable APIs, and intelligent applications**.
-
-Experienced in engineering channel management workflows and backend integrations for the hospitality domain.
-
-I enjoy understanding complex engineering problems, designing maintainable solutions, and exploring the intersection of **Java, distributed systems, and Generative AI**.
+- Software Engineer focused on **backend engineering, distributed systems, and applied AI**.
+- Interested in building scalable backend services, reliable integrations, and intelligent applications.
+- Experienced in engineering channel management workflows and backend integrations for the hospitality domain.
+- Exploring AI-powered applications using **RAG, LLMs, and vector search**.
+- Always learning, building, and improving through practical engineering.
 
 ---
 
-## `02` — ENGINEERING FOCUS
+### ⚡ Engineering Focus
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ Backend Engineering
-
-- Java & Spring Boot
-- RESTful API Design
-- Microservices Architecture
-- Event-Driven Systems
-- Apache Kafka
-- Redis & Caching
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Applied AI & GenAI
-
-- Retrieval-Augmented Generation
-- LLM Integrations
-- Vector Search
-- Spring AI
-- LangChain
-- AI-powered Applications
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗄️ Database Engineering
-
-- PostgreSQL
-- MySQL
-- MongoDB
-- Query Optimization
-- Database Design
-
-</td>
-<td width="50%" valign="top">
-
-### ☁️ Cloud & Full Stack
-
-- Angular & TypeScript
-- Docker
-- AWS
-- Linux
-- Containerized Applications
-
-</td>
-</tr>
-</table>
+| Area | Focus |
+|---|---|
+| Backend Engineering | REST APIs, Microservices, System Design |
+| Distributed Systems | Kafka, Event-Driven Architecture |
+| Applied AI | LLMs, RAG, Spring AI, LangChain |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis |
+| DevOps & Tools | Docker, AWS, Linux, Git |
 
 ---
 
-## `03` — TECHNICAL ARSENAL
+### 🛠️ Tech Stack
 
-<div align="center">
-
-### Backend & Programming
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,kafka&theme=dark" />
-
-### Database & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws,linux&theme=dark" />
-
-### Frontend & Development Tools
-
-<img src="https://skillicons.dev/icons?i=angular,ts,html,css,git,github&theme=dark" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,kafka" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=angular,typescript,docker,aws,linux,git" />
+</p>
 
 ---
 
-## `04` — GITHUB ANALYTICS
+### 🚀 Featured Engineering Work
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend%20Systems-0D1117?style=flat-square&logo=spring&logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/Distributed%20Systems-0D1117?style=flat-square&logo=apachekafka&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/Applied%20AI-0D1117?style=flat-square&logo=openai&logoColor=00E5FF" />
+</p>
 
-<!-- MAIN STATS -->
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=RishabhPathak02&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&icon_color=A78BFA&ring_color=00E5FF" alt="GitHub Statistics" />
-
-<!-- LANGUAGE DISTRIBUTION -->
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RishabhPathak02&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
-
-<br/><br/>
-
-<!-- CONTRIBUTION STREAK -->
-<img width="75%" src="https://streak-stats.demolab.com?user=RishabhPathak02&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Contribution Streak" />
-
-</div>
+- **Backend Development** — Scalable REST APIs, service integrations, and backend workflows.
+- **Distributed Systems** — Event-driven architecture, messaging, and asynchronous processing.
+- **AI Applications** — LLM integration, retrieval-augmented generation, and intelligent search.
 
 ---
 
-## `05` — PROBLEM SOLVING
+### 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img height="180" width="49%" src="https://github-readme-stats.vercel.app/api?username=RishabhPathak02&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" />
+  <img height="180" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhPathak02&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9&bg_color=0D1117" />
+</p>
 
-<a href="https://leetcode.com/u/RishabhPathak02/">
-  <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="https://www.hackerrank.com/profile/rishabhpathak">
-  <img src="https://img.shields.io/badge/HACKERRANK-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
-</a>
-<a href="https://www.codechef.com/users/rishabh_20_02">
-  <img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/RishabhPathak02/">
-  <img width="75%" src="https://leetcard.jacoblin.cool/RishabhPathak02?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode Statistics" />
-</a>
-
-</div>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=RishabhPathak02&theme=transparent&hide_border=true&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&background=0D1117" />
+</p>
 
 ---
 
-## `06` — ENGINEERING PHILOSOPHY
+### 🧠 Problem Solving
 
-<div align="center">
+<p align="center">
+  <a href="https://leetcode.com/u/RishabhPathak02/">
+    <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/rishabhpathak">
+    <img src="https://img.shields.io/badge/HackerRank-0D1117?style=for-the-badge&logo=hackerrank&logoColor=00E5FF" />
+  </a>
+  <a href="https://www.codechef.com/users/rishabh_20_02">
+    <img src="https://img.shields.io/badge/CodeChef-0D1117?style=for-the-badge&logo=codechef&logoColor=A78BFA" />
+  </a>
+</p>
 
-### "Great engineers don't just write code. They understand the problem behind it."
-
-<br/>
-
-`THINK DEEPLY` &nbsp; • &nbsp; `DESIGN CLEANLY` &nbsp; • &nbsp; `BUILD RELIABLY`
-
-</div>
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/RishabhPathak02?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" />
+</p>
 
 ---
 
-<div align="center">
+### 🤝 Let's Connect
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7856FF,100:A78BFA&height=2&section=footer" width="100%" />
+<p align="center">
+  <a href="mailto:rishabh06pathak@gmail.com">
+    <img src="https://img.shields.io/badge/Let's%20Build%20Something%20Together-0D1117?style=for-the-badge&logo=gmail&logoColor=00E5FF" />
+  </a>
+</p>
 
-**Let's connect and build something meaningful.**
+<p align="center">
+  <i>Building reliable systems. Exploring intelligent solutions. Growing every day.</i>
+</p>
 
-<a href="mailto:rishabh06pathak@gmail.com">GET IN TOUCH</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=RishabhPathak02&style=flat-square&color=00E5FF&label=PROFILE+VIEWS" alt="Profile Views" />
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:00E5FF,100:0D1117&height=90&section=footer" width="100%" />
+</p>
